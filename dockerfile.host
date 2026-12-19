@@ -40,8 +40,8 @@ RUN git clone --depth=1 --branch=${FREERTOS_KERNEL_TAG} \
 ENV FREERTOS_KERNEL_PATH=/opt/freertos/kernel
 
 # renovate: datasource=git-tags packageName=https://github.com/FreeRTOS/FreeRTOS-Plus-TCP.git versioning=regex:^V(?<major>\d+)\.(?<minor>\d+)\.(?<patch>\d+)$
-ARG FREERTOS_PLUS_TCP_TAG=V4.4.2
-ARG FREERTOS_PLUS_TCP_SHA=b86ad086e9870099bb0ac18a75dcb7f6dd508cc7
+ARG FREERTOS_PLUS_TCP_TAG=V4.4.3
+ARG FREERTOS_PLUS_TCP_SHA=4310dc20eb8b148022610cf51d7bab8a68b8bf2d
 RUN git clone --depth=1 --branch=${FREERTOS_PLUS_TCP_TAG} \
       https://github.com/FreeRTOS/FreeRTOS-Plus-TCP.git /opt/freertos/plus-tcp \
  && cd /opt/freertos/plus-tcp \

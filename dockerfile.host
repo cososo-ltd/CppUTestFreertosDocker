@@ -10,7 +10,7 @@
 
 # Renovate moves the digest when cpputest publishes (renovate.json); the tag is the
 # line it follows, and never what is pulled.
-FROM ghcr.io/cososo-ltd/cpputest:latest@sha256:f705cc39f967b920e2340b4064b8398a9069d1b5fde08cd39f8b97662cdda7c5
+FROM ghcr.io/cososo-ltd/cpputest:latest@sha256:c762eb4652375ff5188dec01bcbd92572482c73315654f0dce476a70f3bfa4e6
 LABEL Description="CppUTest base + FreeRTOS / CMSIS-RTOS2 / FatFs / LittleFS / Mbed TLS / wolfSSL sources for host-side TDD"
 
 USER root

@@ -59,7 +59,7 @@ ENV FREERTOS_PLUS_TCP_PATH=/opt/freertos/plus-tcp
 # Plus-FAT (SolidSyslog E29). No submodules.
 # renovate: datasource=git-refs packageName=https://github.com/FreeRTOS/Lab-Project-FreeRTOS-FAT.git
 ARG FREERTOS_PLUS_FAT_BRANCH=main
-ARG FREERTOS_PLUS_FAT_SHA=93e8a2d52851d30e37bf79ec8e16f6c18bd12b67
+ARG FREERTOS_PLUS_FAT_SHA=8d3af360625bb65ae2debbcb78317c31473cff01
 RUN git init /opt/freertos/plus-fat \
  && cd /opt/freertos/plus-fat \
  && git remote add origin https://github.com/FreeRTOS/Lab-Project-FreeRTOS-FAT.git \

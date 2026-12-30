@@ -30,8 +30,8 @@ RUN apt-get update \
 # the comment to be picked up; see README.md.
 
 # renovate: datasource=git-tags packageName=https://github.com/FreeRTOS/FreeRTOS-Kernel.git versioning=regex:^V(?<major>\d+)\.(?<minor>\d+)\.(?<patch>\d+)$
-ARG FREERTOS_KERNEL_TAG=V11.3.3
-ARG FREERTOS_KERNEL_SHA=89592801dd8b73329a7583719b7e3567b50910e5
+ARG FREERTOS_KERNEL_TAG=V11.3.4
+ARG FREERTOS_KERNEL_SHA=42f31723b1badb1cf23dbf05934d3d0d8ad65435
 RUN git clone --depth=1 --branch=${FREERTOS_KERNEL_TAG} \
       https://github.com/FreeRTOS/FreeRTOS-Kernel.git /opt/freertos/kernel \
  && cd /opt/freertos/kernel \
